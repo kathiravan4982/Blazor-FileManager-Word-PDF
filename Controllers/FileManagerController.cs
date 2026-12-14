@@ -1,5 +1,4 @@
 ﻿using SfFileService.FileManager.PhysicalFileProvider;
-using Microsoft.AspNetCore.Cors;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Http.Features;
@@ -15,7 +14,6 @@ namespace Blazor_FileManager_Word_PDF.Controllers
 {
 
     [Route("api/[controller]")]
-    [EnableCors("AllowAllOrigins")]
     public class FileManagerController : Controller
     {
         public PhysicalFileProvider operation;
